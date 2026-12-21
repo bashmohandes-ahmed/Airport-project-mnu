@@ -8,7 +8,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 
-import { isSupabaseConfigured } from '../lib/supabase';
+import { isSupabaseConfigured } from './supabase.js';
 
 export default function SettingsPage({ user }) {
   const configured = isSupabaseConfigured;

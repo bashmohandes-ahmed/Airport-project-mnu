@@ -3,17 +3,17 @@
 import { useEffect, useState } from 'react';
 import { AlertCircle, Plane, X } from 'lucide-react';
 
-import Sidebar from './components/Sidebar';
-import Topbar from './components/Topbar';
+import Sidebar from './Sidebar';
+import Topbar from './Topbar';
 
-import Overview from './pages/Overview';
-import ManagementPage from './pages/ManagementPage';
-import SettingsPage from './pages/SettingsPage';
+import Overview from './Overview';
+import ManagementPage from './ManagementPage';
+import SettingsPage from './SettingsPage';
 
 import {
   isSupabaseConfigured,
   supabase,
-} from './lib/supabase';
+} from './supabase.js';
 
 export default function App() {
   const [active, setActive] = useState('Overview');

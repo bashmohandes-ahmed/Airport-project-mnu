@@ -5,16 +5,16 @@ import { Plus, RefreshCw, Search, X } from 'lucide-react';
 import {
   supabase,
   isSupabaseConfigured,
-} from '../lib/supabase';
+} from './supabase.js';
 
 import {
   demoBookings,
   demoEmployees,
   demoPassengers,
   demoFlights,
-} from '../lib/data';
+} from './data.js';
 
-import DataTable from '../components/DataTable';
+import DataTable from './DataTable';
 
 const field = (key, label = key, type = 'text', extra = {}) => ({
   key,

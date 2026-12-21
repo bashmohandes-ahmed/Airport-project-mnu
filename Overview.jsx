@@ -19,15 +19,15 @@ import {
   demoFlights,
   demoPassengers,
   demoEmployees,
-} from '../lib/data';
+} from './data.js';
 
 import {
   supabase,
   isSupabaseConfigured,
-} from '../lib/supabase';
+} from './supabase.js';
 
-import StatCard from '../components/StatCard';
-import DataTable from '../components/DataTable';
+import StatCard from './StatCard';
+import DataTable from './DataTable';
 
 const statusClass = (status) =>
   `status-pill ${
