@@ -1,26 +1,37 @@
-# Mansoura Airport Management — deployment package
+# Mansoura International Airport Website
 
-## Included
-- React + Vite application at the repository root.
-- Supabase URL and publishable key in `.env` for local use.
-- Correct primary-key handling for the app's UUID columns and relation dropdowns.
-- PostgreSQL schema and fictional linked demo data in `supabase/`.
+A world-class airport passenger website inspired by leading international airports, rebuilt with a clear navy, sky-blue and gold design system.
 
-## Important: deploy to Vercel
-This archive is prepared for Vercel/GitHub import, but it cannot delete or replace your live Vercel project automatically.
-1. Back up the existing project and database.
-2. Replace the files in the existing GitHub repository with the contents of this archive, or create a new repository and upload these files.
-3. In Vercel, import that repository (or redeploy the existing project after pushing the replacement files).
-4. In Vercel → Project Settings → Environment Variables, add:
-   - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_PUBLISHABLE_KEY`
-   Use the values from your Supabase project. The local `.env` file is not uploaded by Git because it is ignored.
-5. Deploy.
+**Live demo:** https://bashmohandes-ahmed.github.io/Airport-project-mnu/  
+**Repository:** https://github.com/bashmohandes-ahmed/Airport-project-mnu
 
-## Supabase database
-The project expects the table/column definitions in `supabase/schema.sql`.
-The demo records are in `supabase/seed_demo_data.sql`.
-Do NOT run the schema blindly against your existing database: back it up first and compare its structure. `CREATE TABLE IF NOT EXISTS` will not modify existing incompatible tables. Run the seed script only after confirming the schema matches.
+## Passenger options
 
-## Security
-The publishable key is intended for browser use. Never put a Supabase secret/service-role key in the frontend. Demo passenger details are fictional.
+- Book a flight, online check-in, manage booking and reserve parking tabs
+- Departures and arrivals flight board with live-style search and status badges
+- Security wait, weather and airport operating status
+- Parking options: short stay, long stay, premium valet and EV charging
+- Transport: taxis, ride-hailing, buses, car hire and drop-off guidance
+- Shops, duty free, restaurants, cafés and lounges
+- Terminal guide for check-in, security, gates, arrivals and baggage belts
+- Accessibility, left luggage, lost property and passenger help
+
+## Design
+
+Deep airport navy, sky blue, warm gold calls to action, white service cards and clear green/amber/red flight-status colours. Fully responsive for phone, tablet and desktop, with keyboard-friendly controls and readable contrast.
+
+## Run locally
+
+Open `index.html` in any browser. No build step or API key is required.
+
+## Data note
+
+This is a demonstration website. Flight, weather, waiting-time and price data are samples, not an official airport or airline service.
+
+## Author
+
+Ahmed Farag — https://github.com/bashmohandes-ahmed
+
+## License
+
+MIT
